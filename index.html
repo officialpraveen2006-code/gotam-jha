@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,7 @@
   <title>GOUTAM JHA — Trader & Mentor</title>
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Meta Pixel Code (Apni Pixel ID yahan daalein) -->
+  <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -16,6 +17,7 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
+
     fbq('init', 'YOUR_PIXEL_ID');
     fbq('track', 'PageView');
   </script>
@@ -40,19 +42,16 @@
 
     .telegram-glow {
       background: linear-gradient(180deg, #129cf3 0%, #0077d4 100%);
-      box-shadow:
-        0 8px 28px rgba(10, 145, 235, 0.45),
-        0 0 18px rgba(24, 160, 251, 0.3),
-        inset 0 1px 0 rgba(255, 255, 255, 0.28);
-      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      box-shadow: 0 8px 28px rgba(10,145,235,0.45),
+                  0 0 18px rgba(24,160,251,0.3),
+                  inset 0 1px 0 rgba(255,255,255,0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
 
     .telegram-glow:hover {
       transform: translateY(-1px) scale(1.01);
       filter: brightness(1.06);
-      box-shadow:
-        0 10px 32px rgba(10, 145, 235, 0.58),
-        0 0 24px rgba(24, 160, 251, 0.42);
+      box-shadow: 0 10px 32px rgba(10,145,235,0.58);
     }
 
     .telegram-glow:active {
@@ -70,140 +69,157 @@
     }
   </style>
 </head>
+
 <body class="min-h-screen flex items-center justify-center px-4 py-6">
 
-  <main class="w-full max-w-[410px] flex flex-col items-center text-center">
+<main class="w-full max-w-[410px] flex flex-col items-center text-center">
 
-    <!-- Profile Avatar -->
-    <div class="gold-ring rounded-full mb-5">
-      <img
-        src="profile.jpg"
-        alt="Goutam Jha"
-        class="w-32 h-32 rounded-full object-cover bg-[#242424] block"
-      />
+  <!-- Profile Avatar -->
+  <div class="gold-ring rounded-full mb-5">
+    <img
+      src="profile.jpg"
+      alt="Goutam Jha"
+      class="w-32 h-32 rounded-full object-cover bg-[#242424] block"
+    />
+  </div>
+
+  <!-- Name -->
+  <h1 class="text-[31px] sm:text-[33px] font-extrabold tracking-wide uppercase text-[#f0be53] leading-tight">
+    GOUTAM JHA
+  </h1>
+
+  <p class="mt-1 text-[13px] sm:text-sm font-medium tracking-[0.14em] uppercase text-[#a6a6a6]">
+    TRADER &amp; MENTOR
+  </p>
+
+  <!-- Trust Badge -->
+  <div class="mt-4 flex items-center justify-center gap-2 text-[14px] text-[#e5e7eb]">
+    <svg class="w-4 h-4 text-[#16a34a] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+    </svg>
+    <span>Trusted by thousands of learners</span>
+  </div>
+
+  <!-- Highlight Pills -->
+  <div class="mt-4 w-full grid grid-cols-2 gap-3">
+    <div class="dark-pill rounded-xl py-2.5 px-3 text-[13.5px] font-medium text-[#e5e7eb]">
+      24/7 Updates
     </div>
+    <div class="dark-pill rounded-xl py-2.5 px-3 text-[13.5px] font-medium text-[#e5e7eb]">
+      Free to Join
+    </div>
+  </div>
 
-    <!-- Name & Subtitle -->
-    <h1 class="text-[31px] sm:text-[33px] font-extrabold tracking-wide uppercase text-[#f0be53] leading-tight">
-      GOUTAM JHA
-    </h1>
-    <p class="mt-1 text-[13px] sm:text-sm font-medium tracking-[0.14em] uppercase text-[#a6a6a6]">
-      TRADER &amp; MENTOR
-    </p>
+  <!-- Telegram Button -->
+  <a
+    id="telegram-cta"
+    href="https://t.me/+n5msDt8_RH0zZWNl"
+    target="_blank"
+    rel="noopener noreferrer"
+    onclick="trackTelegramClick()"
+    class="telegram-glow mt-5 w-full rounded-full py-4 px-6 flex items-center justify-center gap-2.5 text-white font-semibold text-[18px] tracking-wide"
+  >
+    <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24">
+      <path d="M21.944 4.668a1.5 1.5 0 0 0-1.61-.24L3.21 11.028c-1.45.56-1.425 2.625.038 3.15l3.733 1.338 1.44 4.656c.385 1.245 1.98 1.592 2.845.617l2.06-2.322 3.96 2.905c1.05.77 2.54.195 2.805-1.084l2.538-12.24a1.5 1.5 0 0 0-.65-1.713zM9.64 14.95l8.39-7.45-6.64 8.89-.33 3.12-1.42-4.56z"/>
+    </svg>
+    <span>Join Free Telegram</span>
+  </a>
 
-    <!-- Trust Badge -->
-    <div class="mt-4 flex items-center justify-center gap-2 text-[14px] text-[#e5e7eb]">
-      <svg class="w-4 h-4 text-[#16a34a] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+  <!-- Countdown -->
+  <p id="redirect-text" class="mt-3 text-[13px] text-[#9ca3af]">
+    Redirecting to Telegram in <span id="countdown">14</span> seconds...
+  </p>
+
+  <!-- Features -->
+  <div class="mt-5 w-full space-y-2.5 text-left">
+
+    <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
+      <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
       </svg>
-      <span>Trusted by thousands of learners</span>
+      <span class="text-[14px] text-[#e5e7eb]">Market Insights &amp; Discussions</span>
     </div>
 
-    <!-- Highlight Pills -->
-    <div class="mt-4 w-full grid grid-cols-2 gap-3">
-      <div class="dark-pill rounded-xl py-2.5 px-3 text-[13.5px] font-medium text-[#e5e7eb]">
-        24/7 Updates
-      </div>
-      <div class="dark-pill rounded-xl py-2.5 px-3 text-[13.5px] font-medium text-[#e5e7eb]">
-        Free to Join
-      </div>
+    <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
+      <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
+      </svg>
+      <span class="text-[14px] text-[#e5e7eb]">Learn with Experts</span>
     </div>
 
-    <!-- Primary Telegram CTA Button -->
+    <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
+      <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
+      </svg>
+      <span class="text-[14px] text-[#e5e7eb]">Practical Strategies</span>
+    </div>
+
+  </div>
+
+  <!-- Tagline -->
+  <div class="mt-5 flex items-center justify-center gap-2 text-[17px] sm:text-[18px] font-bold text-[#10b981]">
+    <span>⚡</span>
+    <span>Stay Ahead with Knowledge</span>
+    <span>⚡</span>
+  </div>
+
+  <!-- Footer -->
+  <div class="mt-5 w-full rounded-xl bg-[#1d1d1d] border border-[#2c2c2c] py-3 px-4 text-[12.5px] text-[#9ca3af]">
+    ads managed by :
     <a
-      id="telegram-cta"
       href="https://t.me/+n5msDt8_RH0zZWNl"
       target="_blank"
       rel="noopener noreferrer"
-      onclick="trackTelegramClick()"
-      class="telegram-glow mt-5 w-full rounded-full py-4 px-6 flex items-center justify-center gap-2.5 text-white font-semibold text-[18px] tracking-wide"
+      class="underline text-[#3b82f6] hover:text-[#60a5fa]"
     >
-      <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24">
-        <path d="M21.944 4.668a1.5 1.5 0 0 0-1.61-.24L3.21 11.028c-1.45.56-1.425 2.625.038 3.15l3.733 1.338 1.44 4.656c.385 1.245 1.98 1.592 2.845.617l2.06-2.322 3.96 2.905c1.05.77 2.54.195 2.805-1.084l2.538-12.24a1.5 1.5 0 0 0-.65-1.713zM9.64 14.95l8.39-7.45-6.64 8.89-.33 3.12-1.42-4.56z"/>
-      </svg>
-      <span>Join Free Telegram</span>
+      kaif advertising agency
     </a>
+  </div>
 
-    <!-- Auto Redirect Countdown -->
-    <p id="redirect-text" class="mt-3 text-[13px] text-[#9ca3af]">
-      Redirecting to Telegram in <span id="countdown">14</span> seconds...
-    </p>
+</main>
 
-    <!-- Feature List -->
-    <div class="mt-5 w-full space-y-2.5 text-left">
-      <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
-        <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <circle cx="12" cy="12" r="9"></circle>
-          <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
-        </svg>
-        <span class="text-[14px] text-[#e5e7eb]">Market Insights &amp; Discussions</span>
-      </div>
+<script>
+  // Same Telegram link everywhere
+  const TELEGRAM_URL = "https://t.me/+n5msDt8_RH0zZWNl";
 
-      <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
-        <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <circle cx="12" cy="12" r="9"></circle>
-          <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
-        </svg>
-        <span class="text-[14px] text-[#e5e7eb]">Learn with Experts</span>
-      </div>
+  let secondsLeft = 14;
+  let userClicked = false;
 
-      <div class="feature-card rounded-xl px-4 py-3 flex items-center gap-3">
-        <svg class="w-4 h-4 text-[#22c55e] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <circle cx="12" cy="12" r="9"></circle>
-          <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5"></path>
-        </svg>
-        <span class="text-[14px] text-[#e5e7eb]">Practical Strategies</span>
-      </div>
-    </div>
+  const countdownEl = document.getElementById("countdown");
+  const redirectTextEl = document.getElementById("redirect-text");
+  const ctaLink = document.getElementById("telegram-cta");
 
-    <!-- Tagline -->
-    <div class="mt-5 flex items-center justify-center gap-2 text-[17px] sm:text-[18px] font-bold text-[#10b981]">
-      <span>⚡</span>
-      <span>Stay Ahead with Knowledge</span>
-      <span>⚡</span>
-    </div>
+  function trackTelegramClick() {
+    userClicked = true;
 
-    <!-- Footer Credit Box -->
-    <div class="mt-5 w-full rounded-xl bg-[#1d1d1d] border border-[#2c2c2c] py-3 px-4 text-[12.5px] text-[#9ca3af]">
-      ads managed by :
-      <a
-        href="https://t.me/+n5msDt8_RH0zZWNl"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="underline text-[#3b82f6] hover:text-[#60a5fa]"
-      >
-        kaif advertising agency
-      </a>
-    </div>
-
-  </main>
-
-  <script>
-    const TELEGRAM_URL = "https://t.me/your_channel_username";
-    let secondsLeft = 14;
-    const countdownEl = document.getElementById("countdown");
-    const redirectTextEl = document.getElementById("redirect-text");
-    const ctaLink = document.getElementById("telegram-cta");
-
-    ctaLink.href = TELEGRAM_URL;
-
-    function trackTelegramClick() {
-      if (typeof fbq === "function") {
-        fbq("track", "Lead");
-      }
+    if (typeof fbq === "function") {
+      fbq("track", "Lead");
     }
+  }
 
-    const timer = setInterval(() => {
-      secondsLeft -= 1;
-      if (secondsLeft > 0) {
-        countdownEl.textContent = secondsLeft;
-      } else {
-        clearInterval(timer);
+  const timer = setInterval(() => {
+    secondsLeft--;
+
+    if (secondsLeft > 0) {
+      countdownEl.textContent = secondsLeft;
+    } else {
+      clearInterval(timer);
+
+      if (!userClicked) {
         redirectTextEl.textContent = "Redirecting to Telegram now...";
-        trackTelegramClick();
+
+        if (typeof fbq === "function") {
+          fbq("track", "Lead");
+        }
+
         window.location.href = TELEGRAM_URL;
       }
-    }, 1000);
-  </script>
+    }
+  }, 1000);
+</script>
+
 </body>
 </html>
